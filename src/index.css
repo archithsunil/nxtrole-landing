@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global font */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8fafc;
+}
+
+/* subtle shadows and separators */
+.card-shadow {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+hr.separator {
+  border: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+.icon-bg {
+  background: rgba(14, 165, 233, 0.08);
+}
